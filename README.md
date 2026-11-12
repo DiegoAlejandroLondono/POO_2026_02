@@ -11,32 +11,46 @@ Repositorio dedicado a la resolución de las actividades del curso de **Programa
 - **Docente:** Walter Hugo Arboleda Mazo
 - **Periodo académico:** 2026-2S
 
+## Actividades
+
+- **[Actividad 1](Actividad_1/README.md):** Ejercicios iniciales de programación orientada a objetos.
+- **[Actividad 2](Actividad_2/README.md):** Modelado de clases y objetos, figuras geométricas y operaciones bancarias.
+- **[Actividad 3](Actividad_3/README.md):** Interfaces gráficas para el cálculo de notas y las propiedades de sólidos geométricos.
+- **[Actividad 4](Actividad_4/README.md):** Manejo de excepciones, validación de datos y lectura de archivos de texto mediante interfaces gráficas.
+
 ## Estructura del repositorio
 
 ```text
-POO_2026_02
+POO_2026_02/
 ├── README.md
-├── Actividad_1
-|   ├── ejercicio_04.py
-|   ├── ejercicio_05.py
-|   ├── ejercicio_12.py
-|   ├── ejercicio_14.py
-|   ├── ejercicio_17.py
-|   └── README.md
-└── Actividad_2
-|   ├── ejercicio_2.1.py
-|   ├── ejercicio_2.2.py
-|   ├── ejercicio_2.3.py
-|   ├── ejercicio_2.4.py
-|   ├── ejercicio_2.5.py
-|   └── README.md
-└── Actividad_3/
-    ├── ejercicio_8.2.py
-    ├── ejercicio_8.3.py
-    ├── Cilindro.png
-    ├── Cubo.png
-    ├── Esfera.png
-    ├── Piramide.png
-    ├── Prisma.png
+├── Actividad_1/
+│   ├── ejercicio_04.py
+│   ├── ejercicio_05.py
+│   ├── ejercicio_12.py
+│   ├── ejercicio_14.py
+│   ├── ejercicio_17.py
+│   └── README.md
+├── Actividad_2/
+│   ├── ejercicio_2.1.py
+│   ├── ejercicio_2.2.py
+│   ├── ejercicio_2.3.py
+│   ├── ejercicio_2.4.py
+│   ├── ejercicio_2.5.py
+│   └── README.md
+├── Actividad_3/
+│   ├── ejercicio_8.2.py
+│   ├── ejercicio_8.3.py
+│   ├── cilindro.png
+│   ├── cubo.png
+│   ├── esfera.png
+│   ├── piramide.png
+│   ├── prisma.png
+│   └── README.md
+└── Actividad_4/
+│   ├── ejercicio_6.4.py
+│   ├── ejercicio_6.5.py
+│   ├── ejercicio_6.6.py
+│   ├── ejercicio_6.7.py
+│   ├── ejercicio_6.8.py
     └── README.md
 ```
