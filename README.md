@@ -52,5 +52,6 @@ POO_2026_02/
 │   ├── ejercicio_6.6.py
 │   ├── ejercicio_6.7.py
 │   ├── ejercicio_6.8.py
+│   ├── prueba.txt
     └── README.md
 ```

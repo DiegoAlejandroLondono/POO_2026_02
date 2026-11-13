@@ -1,0 +1,15 @@
+Este es un ejemplo de texto escrito por IA para validar el funcionamiento del código.
+
+Pendientes para el jueves
+
+¡No olvidar la reunión de mañana a las 10:30! Andrés lleva el portátil y yo llevo el café. ¿Quién consigue una extensión? El salón es el 204-B.
+
+La impresión cuesta $2.500 por persona. Si somos 4, el total sería $10.000. En la papelería de la esquina ofrecen un 15% de descuento, pero hay que preguntar si aplica.
+
+Para el ejercicio anoté estas cuentas: 8 + 2 = 10, 9 - 4 = 5, 3 * 6 = 18 y 20 / 4 = 5. También quedaron estas: 2³ = 8, √16 = 4 y π ≈ 3.1416.
+
+El archivo debe llamarse "versión_final.txt", aunque ya tenemos una carpeta con el nombre 'final_ahora_sí'. Dejé las notas en [pendientes] y marqué lo urgente con #. La clave del ejemplo era {Café_2026!}, pero es inventada.
+
+Si algo no abre, revisar la ruta C:\Clases\POO\prueba.txt. Para recordar: <entrada> -> lectura -> <salida>. Falta comprobar los símbolos & y @, y la barra vertical | que siempre se me olvida.
+
+Eso es todo por hoy… ¡Ojalá esta vez sí terminemos antes de las 6:00!
