@@ -1,0 +1,25 @@
+NÓMINA DE EMPLEADOS
+
+Nombre: Diego
+Apellidos: Londono
+Cargo: Directivo
+Género: Masculino
+Salario por día: $200,000.00
+Días trabajados: 24
+Otros ingresos: $10,000,000.00
+Pagos por salud: $500,000.00
+Aporte a pensiones: $1,500,000.00
+Sueldo mensual: $12,800,000.00
+
+Nombre: Javier
+Apellidos: Perwz
+Cargo: Operativo
+Género: Masculino
+Salario por día: $50,000.00
+Días trabajados: 24
+Otros ingresos: $100,000.00
+Pagos por salud: $100,000.00
+Aporte a pensiones: $1,000,000.00
+Sueldo mensual: $200,000.00
+
+TOTAL DE LA NÓMINA: $13,000,000.00

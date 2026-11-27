@@ -17,6 +17,7 @@ Repositorio dedicado a la resolución de las actividades del curso de **Programa
 - **[Actividad 2](Actividad_2/README.md):** Modelado de clases y objetos, figuras geométricas y operaciones bancarias.
 - **[Actividad 3](Actividad_3/README.md):** Interfaces gráficas para el cálculo de notas y las propiedades de sólidos geométricos.
 - **[Actividad 4](Actividad_4/README.md):** Manejo de excepciones, validación de datos y lectura de archivos de texto mediante interfaces gráficas.
+- **[Actividad 5](Actividad_5/README.md):** Cálculo de nómina y gestión del ingreso y salida de huéspedes de un hotel mediante interfaces gráficas.
 
 ## Estructura del repositorio
 
@@ -46,12 +47,16 @@ POO_2026_02/
 │   ├── piramide.png
 │   ├── prisma.png
 │   └── README.md
-└── Actividad_4/
+├── Actividad_4/
 │   ├── ejercicio_6.4.py
 │   ├── ejercicio_6.5.py
 │   ├── ejercicio_6.6.py
 │   ├── ejercicio_6.7.py
 │   ├── ejercicio_6.8.py
 │   ├── prueba.txt
+│   └── README.md
+└── Actividad_5/
+    ├── ejercicio_8.4.py
+    ├── ejercicio_8.5.py
     └── README.md
 ```
